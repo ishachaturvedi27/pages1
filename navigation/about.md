@@ -5,7 +5,7 @@ title: About
 description: My name is John, often referred to as "Mr M(ort)" in my CompSci classes. I am primary author and keeper of these CompSci materials.
 ---
 
-## As a conversation Starter
+## As a conversation Starte
 
 Here are some places I have lived.
 
